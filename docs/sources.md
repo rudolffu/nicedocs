@@ -9,7 +9,7 @@ This page lists each resource and how it is used here.
 | [Documentation guide](https://www.writethedocs.org/guide/) | **Adapted.** The foundation of every skill (CC BY-NC-SA 4.0; see [ATTRIBUTION.md](../ATTRIBUTION.md)). |
 | [Content by topic](https://www.writethedocs.org/topics/) | **Linked** as further reading: an index of talks and newsletter articles by subject. |
 | [Talk videos](https://www.youtube.com/c/WritetheDocs) | **Linked** as further reading. Not reproduced. |
-| [Newsletter](https://www.writethedocs.org/newsletter/) | **Partly adapted.** Selected sections on callouts, screenshots, diagrams, animated GIFs, and alt text feed `docs-design`. Other issues are linked as further reading. |
+| [Newsletter](https://www.writethedocs.org/newsletter/) | **Partly adapted.** Selected sections on callouts, screenshots, diagrams, animated GIFs, and alt text feed `docs-design`. Sections on UI audits, style, error messages, and edge cases feed `docs-review`. |
 | [Podcast](https://www.writethedocs.org/podcast/) | **Linked** as further reading. |
 | [Book club](https://www.writethedocs.org/book-club/) | **Linked** as further reading. |
 | [Reading list](https://www.writethedocs.org/books/) | **Titles only.** The books are copyrighted works; skills mention a few by title. |
@@ -26,7 +26,7 @@ For the exact page-to-file map, see [ATTRIBUTION.md](../ATTRIBUTION.md#source-pa
 |---|---|
 | Documentation principles | [`docs-principles`](../skills/docs-principles/SKILL.md) |
 | How to start writing; starting a new doc | [`project-docs`](../skills/project-docs/SKILL.md) |
-| Style guides, accessibility, reducing bias, UX writing | [`docs-review`](../skills/docs-review/SKILL.md) |
+| Style guides, accessibility, reducing bias, UX writing, UI copy audits | [`docs-review`](../skills/docs-review/SKILL.md) |
 | Markup languages | [`docs-markup`](../skills/docs-markup/SKILL.md) |
 | Docs as code, DocOps, tools, SEO, API documentation | [`docs-tooling`](../skills/docs-tooling/SKILL.md) |
 | Mindshare, support teams, imposter syndrome | [`docs-advocacy`](../skills/docs-advocacy/SKILL.md) |

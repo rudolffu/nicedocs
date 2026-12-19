@@ -1,10 +1,10 @@
 ---
 name: docs-review
-description: Review and edit documentation drafts for style-guide consistency, accessibility (a11y), inclusive and bias-free language, plain language for non-native readers, and UX microcopy such as error messages, buttons, and labels, using Write the Docs guidance. Use when asked to proofread, copy-edit, review, or polish docs, a README, a docs pull request, CLI help text, or UI strings, or to pick or create a style guide.
+description: Review and edit documentation drafts for style-guide consistency, accessibility (a11y), inclusive and bias-free language, plain language for non-native readers, and UX microcopy such as error messages, buttons, and labels, using Write the Docs guidance. Use when asked to proofread, copy-edit, review, or polish docs, a README, a docs pull request, CLI help text, or UI strings, audit UI copy across a workflow, write product microcopy for forms, empty states, confirmations, or notifications, or to pick or create a style guide.
 license: CC-BY-NC-SA-4.0
 metadata:
   author: Yuming Fu
-  source: Write the Docs Documentation Guide (writethedocs/www@c37669d)
+  source: Write the Docs Documentation Guide and newsletter (writethedocs/www@c37669d)
 ---
 
 # Documentation review
@@ -50,8 +50,15 @@ Use [references/inclusive-language.md](references/inclusive-language.md):
 - Keep voice and tone steady. Prefer second person and active voice for instructions.
 
 ## 5. UX writing and microcopy (when reviewing UI or CLI text)
-Use [references/ux-writing.md](references/ux-writing.md), especially the error-message
-checklist.
+- Identify the user's task, the current state, and what the action actually does.
+  Use [UX writing](references/ux-writing.md) for error recovery and to decide what
+  belongs in the interface or the docs.
+- For individual strings, use [microcopy patterns](references/ux-writing-patterns.md).
+  When asked to write copy, give the proposed text for each state and flag any
+  assumptions that affect its accuracy.
+- For a whole workflow, follow the [UI copy audit](references/ui-copy-audit.md).
+  Include the screen or string ID and the original wording in each finding.
+  Say which states you could verify.
 
 ## Reporting
 - Give findings as a table or list ordered by pass. Each finding has the location

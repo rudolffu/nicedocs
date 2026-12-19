@@ -18,6 +18,8 @@ All notable changes to this project are documented here. The format follows
 - CI actions updated to current major versions.
 
 ### Added
+- `docs-review` now covers UI copy audits, microcopy patterns, error recovery,
+  and how to choose between inline help and linked documentation.
 - `docs-design` skill for visual design: themes and extensions, layout and callouts,
   screenshots and screenshot style guides, diagrams, animated GIFs and video, badges, and
   alt text. Adapted from the WTD Sphinx themes page and selected WTD newsletter sections.

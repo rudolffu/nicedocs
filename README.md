@@ -33,7 +33,7 @@ evidence and proposes prioritized fixes. For other tools, see [Install](#install
 |---|---|
 | [`docs-principles`](skills/docs-principles/SKILL.md) | Audit or structure docs against the WTD principles (ARID, skimmable, current, discoverable, complete…) |
 | [`project-docs`](skills/project-docs/SKILL.md) | Write a README and core project docs, release notes, and FAQs, with templates |
-| [`docs-review`](skills/docs-review/SKILL.md) | Review drafts for style-guide consistency, accessibility, inclusive language, and microcopy |
+| [`docs-review`](skills/docs-review/SKILL.md) | Review drafts for style, accessibility, and inclusive language. Write microcopy and audit UI workflows. |
 | [`docs-markup`](skills/docs-markup/SKILL.md) | Write, fix, and convert Markdown, reStructuredText, AsciiDoc, and XML |
 | [`docs-tooling`](skills/docs-tooling/SKILL.md) | Set up docs as code, choose a generator, add docs CI (build, links, Vale), SEO, and API docs |
 | [`docs-advocacy`](skills/docs-advocacy/SKILL.md) | Make the case for docs work, build a docs culture, work with support, and handle imposter syndrome |
@@ -131,6 +131,8 @@ validator needs Python 3.9 or later. Neither needs extra packages.
 | "Write a README for this repo." | `project-docs` |
 | "Draft release notes for v2.3 from the merged PRs." | `project-docs` |
 | "Review this PR's docs changes for style, accessibility, and inclusive language." | `docs-review` |
+| "Audit the invitation flow for misleading messages, from sending through acceptance." | `docs-review` |
+| "Write empty states for a new project list and a filtered list with no matches." | `docs-review` |
 | "Rewrite these error messages so they tell users how to fix the problem." | `docs-review` |
 | "Convert `guide.md` to reStructuredText for our Sphinx site." | `docs-markup` |
 | "Add link checking and Vale to our docs CI." | `docs-tooling` |

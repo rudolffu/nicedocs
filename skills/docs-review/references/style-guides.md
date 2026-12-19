@@ -21,6 +21,18 @@ Minimal project style guide outline:
 5. Accessibility and inclusive-language rules (see the sibling references).
 6. Content-type rules: tutorials, how-tos, reference, release notes, error messages.
 
+## UI conventions
+
+Record recurring decisions with examples from the product. Include the preferred
+term, its meaning, capitalization, and where it appears. For example, use
+**Invite member** to open the form and **Send invitation** to submit it.
+Repeat those labels exactly in instructions.
+
+Keep the label short enough to scan. If it needs a paragraph to explain,
+check whether the action itself could be simpler. Put optional detail in
+[contextual help](ux-writing.md#where-does-the-explanation-belong).
+Test the wording in the interface before setting a word limit.
+
 ## Published guides (linked; consult the original)
 Traditional general references: [AP Stylebook](https://www.apstylebook.com/),
 [Chicago Manual of Style](https://www.chicagomanualofstyle.org/).
@@ -67,4 +79,7 @@ monkey-patching.
 
 ---
 
-*Adapted from "[Style Guides](https://www.writethedocs.org/guide/writing/style-guides/)" (source: [`docs/guide/writing/style-guides.md`](https://github.com/writethedocs/www/blob/c37669d0c87740b1455821cbee7fc10c8ee6cf7f/docs/guide/writing/style-guides.md)), © Write the Docs contributors, licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Changes: condensed, selected links, and added a project style-guide outline for agents, by Yuming Fu, 2026.*
+*Adapted from the Write the Docs guide and newsletter sections listed below, © Write the Docs contributors, licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Yuming Fu, 2026. Condensed the guide, selected links, and added a project outline and UI conventions.*
+
+- [Style guides](https://github.com/writethedocs/www/blob/c37669d0c87740b1455821cbee7fc10c8ee6cf7f/docs/guide/writing/style-guides.md)
+- [The Enforcer: UI Style Guides Edition](https://github.com/writethedocs/www/blob/c37669d0c87740b1455821cbee7fc10c8ee6cf7f/docs/blog/newsletter-june-2017.rst)

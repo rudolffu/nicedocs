@@ -39,7 +39,7 @@ checklists, and templates for AI agents**. Specifically:
 | `writing/style-guides.md` | `skills/docs-review/references/style-guides.md`, `skills/docs-review/references/ux-writing.md`, `skills/docs-review/references/inclusive-language.md`, `skills/project-docs/references/content-types.md`, `skills/docs-tooling/references/api-docs.md` |
 | `writing/accessibility.md` | `skills/docs-review/references/accessibility.md` |
 | `writing/reducing-bias.md` | `skills/docs-review/references/inclusive-language.md` |
-| `ux-writing.rst` | `skills/docs-review/references/ux-writing.md` |
+| `ux-writing.rst` | `skills/docs-review/references/ux-writing.md`, `skills/docs-review/references/ux-writing-patterns.md` |
 | `writing/markdown.md` | `skills/docs-markup/references/markdown.md` |
 | `writing/reStructuredText.rst` | `skills/docs-markup/references/restructuredtext.md` |
 | `writing/asciidoc.rst` | `skills/docs-markup/references/asciidoc.md` |
@@ -57,6 +57,11 @@ checklists, and templates for AI agents**. Specifically:
 
 | WTD newsletter section (`docs/blog/…`) | Adapted in |
 |---|---|
+| `newsletter-september-2016.md`: "What to include in your UI copy" | `skills/docs-review/references/ux-writing.md` |
+| `newsletter-june-2022.rst`: "Edge cases and when (and where!) to document them" | `skills/docs-review/references/ux-writing.md` |
+| `newsletter-june-2018.rst`: "Short advice for writing error messages" | `skills/docs-review/references/ux-writing.md` |
+| `newsletter-june-2017.rst`: "The Enforcer: UI Style Guides Edition" | `skills/docs-review/references/style-guides.md` |
+| `newsletter-february-2017.rst`: "Running an effective audit of your UI text" | `skills/docs-review/references/ui-copy-audit.md` |
 | `newsletter-october-2024.rst`: "Using callouts/admonitions in tech docs" | `skills/docs-design/references/layout-and-callouts.md` |
 | `newsletter-november-2025.rst`: "Create a screenshot style guide" | `skills/docs-design/references/screenshots.md` |
 | `newsletter-may-2020.rst`: "Tips for creating quality screenshots" | `skills/docs-design/references/screenshots.md` |

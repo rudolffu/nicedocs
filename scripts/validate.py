@@ -9,7 +9,7 @@ Checks:
   2. All plugin manifests parse as JSON and agree on name and version.
   3. Every skills/*/references/*.md ends with a Write the Docs attribution footer that
      cites the pinned commit.
-  4. Relative Markdown links resolve (templates under assets/ are skipped).
+  4. Relative Markdown links resolve outside templates, virtual environments, and builds.
 
 Exit code 0 means everything passed.
 """
@@ -144,6 +144,8 @@ def strip_code(text: str) -> str:
 def check_links() -> None:
     for md in sorted(ROOT.rglob("*.md")):
         rel_parts = md.relative_to(ROOT).parts
+        if rel_parts[0] in {".venv", "venv", "_build"}:
+            continue
         if ".git" in rel_parts or "assets" in rel_parts:
             continue
         for target in LINK_RE.findall(strip_code(md.read_text(encoding="utf-8"))):
